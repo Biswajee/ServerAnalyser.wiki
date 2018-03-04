@@ -1,4 +1,4 @@
-# Home
+# Introduction
 
 Are you a security enthusiast hoping to find better solutions towards network security and forensics. Well, this is the project you should lay hands on as a starter. The project aims at security beyond network and application level firewalls protecting the server. ServerAnalyser is capable of running on a windows server logging all the network activity in and out to provide a detailed forensics report of the breach occurred in a server.
 
